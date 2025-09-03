@@ -1,0 +1,182 @@
+[
+  {
+    "name": "guest_id_marketing",
+    "value": "v1%3A175684476980159703",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1791404770.517565,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_ads",
+    "value": "v1%3A175684476980159703",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1791404770.517674,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "personalization_id",
+    "value": "\"v1_BNqrjf9IQRmMr6CZMzUujQ==\"",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1791404770.517706,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id",
+    "value": "v1%3A175684476980159703",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1791404770.517722,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_marketing",
+    "value": "v1%3A175684477011967769",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791485344.732913,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id_ads",
+    "value": "v1%3A175684477011967769",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791485344.732764,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "guest_id",
+    "value": "v1%3A175684477011967769",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791404770.846308,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "personalization_id",
+    "value": "\"v1_7Zhbcyv5h31c2tF67dS/3A==\"",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791404770.895213,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cuid",
+    "value": "186c24d28944469d986df0749a3215a1",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791485343,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "kdt",
+    "value": "1w00yf6ZdnEWdqGphnHK5Ef96FoJX2ngQEO8Aas2",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791404833.988509,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "auth_token",
+    "value": "fe3ff75dab0b060fed617458946dea9d18c1bae0",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791404833.988651,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "ct0",
+    "value": "e57bb3ee1933434da15476674433228d492efbf964e9b5f6a3d46e0280b145415eab91fb24573136e9be25441caea901df28fb0689d1b0e17a7d6549c331946bd120ee145bd0a83bb5a7978e7eaa979e",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1791404834.39215,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "att",
+    "value": "1-pKTrUHgvIEy8X52BQb5Njp6MyelqQJTT9Ml1gzFy",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1756931234.765921,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "lang",
+    "value": "en",
+    "domain": "x.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "twid",
+    "value": "u%3D1257331466201108482",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1788461344.732982,
+    "httpOnly": false,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "IDE",
+    "value": "AHWqTUm6Da1KU0n68T3aV08yllbI3VrNmaiPtZDPUMoy6Jojd8JNWBzaDAx2ytyRRt4",
+    "domain": ".doubleclick.net",
+    "path": "/",
+    "expires": 1791470788.7384,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "ZbMwMUbHwm9a1nFnlv1W5DxviOYRkC0ZMiILd_B3pUY-1756925340-1.0.1.1-FzWaXPOYML4ACpmyJDsAjFqInILIAdsaujNJRF6Zpr.tQIKQMpg4.NiZJd30ruN3UrQxMsnW0MOeMgfapaM8aa.YogNOgmO0LMMcScbT_Hg",
+    "domain": ".twitter.com",
+    "path": "/",
+    "expires": 1756927141.068073,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "__cf_bm",
+    "value": "1H3lA7nwwuoC_l5djrqh93SULsiWurXUguOFHX5lYQw-1756925344-1.0.1.1-yUJCcNxF9sdz90HqZT6gNzA6w68fxYxdgykZL4oOuUi6QeVpZjZzrAH5C_QSx.mJ1XZuh3oNzAFGfN0706zEfyYyp3dHKUotnRrZcRKM3QY",
+    "domain": ".x.com",
+    "path": "/",
+    "expires": 1756927144.538514,
+    "httpOnly": true,
+    "secure": true,
+    "sameSite": "None"
+  }
+]

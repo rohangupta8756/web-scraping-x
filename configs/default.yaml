@@ -1,0 +1,5 @@
+
+collector:
+  rate_limit_per_min: 120
+storage:
+  parquet_base: data/parquet
